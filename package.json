@@ -1,0 +1,15 @@
+{
+  "name": "express-middleware-route-protection",
+  "version": "1.0.0",
+  "description": "Express app with auth middleware and protected route",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
